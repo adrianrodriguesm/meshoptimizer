@@ -17,3 +17,10 @@ compile_commands.json
 /data/
 /*.log
 /perf.data*
+
+# Cerberus Premake output
+/bin/
+/bin-int/
+/*.vcxproj
+/*.vcxproj.filters
+/*.vcxproj.user
